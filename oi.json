@@ -1,3 +1,111 @@
 {
-  "status": "empty"
+  "expiry": "20250028",
+  "base": 680.0,
+  "strikes": [
+    {
+      "strike": 670,
+      "call_oi": NaN,
+      "put_oi": NaN
+    },
+    {
+      "strike": 671,
+      "call_oi": NaN,
+      "put_oi": NaN
+    },
+    {
+      "strike": 672,
+      "call_oi": NaN,
+      "put_oi": NaN
+    },
+    {
+      "strike": 673,
+      "call_oi": NaN,
+      "put_oi": NaN
+    },
+    {
+      "strike": 674,
+      "call_oi": NaN,
+      "put_oi": NaN
+    },
+    {
+      "strike": 675,
+      "call_oi": NaN,
+      "put_oi": NaN
+    },
+    {
+      "strike": 676,
+      "call_oi": NaN,
+      "put_oi": NaN
+    },
+    {
+      "strike": 677,
+      "call_oi": NaN,
+      "put_oi": NaN
+    },
+    {
+      "strike": 678,
+      "call_oi": NaN,
+      "put_oi": NaN
+    },
+    {
+      "strike": 679,
+      "call_oi": NaN,
+      "put_oi": NaN
+    },
+    {
+      "strike": 680,
+      "call_oi": NaN,
+      "put_oi": NaN
+    },
+    {
+      "strike": 681,
+      "call_oi": NaN,
+      "put_oi": NaN
+    },
+    {
+      "strike": 682,
+      "call_oi": NaN,
+      "put_oi": NaN
+    },
+    {
+      "strike": 683,
+      "call_oi": NaN,
+      "put_oi": NaN
+    },
+    {
+      "strike": 684,
+      "call_oi": NaN,
+      "put_oi": NaN
+    },
+    {
+      "strike": 685,
+      "call_oi": NaN,
+      "put_oi": NaN
+    },
+    {
+      "strike": 686,
+      "call_oi": NaN,
+      "put_oi": NaN
+    },
+    {
+      "strike": 687,
+      "call_oi": NaN,
+      "put_oi": NaN
+    },
+    {
+      "strike": 688,
+      "call_oi": NaN,
+      "put_oi": NaN
+    },
+    {
+      "strike": 689,
+      "call_oi": NaN,
+      "put_oi": NaN
+    },
+    {
+      "strike": 690,
+      "call_oi": NaN,
+      "put_oi": NaN
+    }
+  ]
 }
